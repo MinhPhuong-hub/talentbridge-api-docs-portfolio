@@ -16,6 +16,7 @@ API documentation portfolio showcasing OpenAPI, docs-as-code, runnable examples,
 |---|---|
 | [`openapi.yaml`](openapi.yaml) | Contract-first API reference |
 | [API review notes](docs/en/api-review-notes.md) | Requirement ambiguity and portfolio assumptions |
+| [GitHub REST API Contract Audit](docs/API-AUDIT.md) | Independent real-world API audit: HTTP responses, OpenAPI contract checks, required fields, and testing limitations |
 | [Jobs API](docs/en/jobs-api.md) | Developer-focused reference |
 | [Applications API](docs/en/applications-api.md) | Submission, review, status update and known contract gaps |
 | [Contract decision record](docs/en/contract-decision-record.md) | Explicit assumptions and unresolved questions |
