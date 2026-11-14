@@ -14,6 +14,7 @@ Portfolio tài liệu API minh họa OpenAPI, docs-as-code, ví dụ chạy đư
 |---|---|
 | [`openapi.yaml`](openapi.yaml) | Đặc tả API theo hợp đồng |
 | [Ghi chú rà soát API](docs/vi/api-review-notes.md) | Nhận diện điểm mơ hồ và giả định trong portfolio |
+| [Báo cáo kiểm tra GitHub REST API](docs/API-AUDIT.vi.md) | Kiểm tra API thực tế: HTTP response, OpenAPI Schema, trường bắt buộc và xử lý lỗi |
 | [Jobs API](docs/vi/jobs-api.md) | Tài liệu tham chiếu cho developer |
 | [Xử lý lỗi](docs/vi/errors.md) | HTTP status và hướng xử lý |
 | [Release notes](docs/vi/release-notes/v1.1.0.md) | Truyền đạt thay đổi |
